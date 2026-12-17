@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Услуги и цены — полировка, керамика, PPF, химчистка | DetailPro Казань</title>
+  <meta name="description" content="Прайс-лист DetailPro в Казани: полировка кузова, керамическое покрытие, PPF, химчистка салона и пакеты «Под ключ» с выгодой до 20%. Гарантия до 3 лет." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://detailpro-kzn.ru/services.html" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="DetailPro" />
+  <meta property="og:locale" content="ru_RU" />
+  <meta property="og:title" content="Услуги и цены — DetailPro, Казань" />
+  <meta property="og:description" content="Полный прайс: экстерьер, защита, химчистка и комплексные пакеты «Под ключ» с выгодой до 20%." />
+  <meta property="og:url" content="https://detailpro-kzn.ru/services.html" />
+  <meta property="og:image" content="https://detailpro-kzn.ru/images/og-cover.jpg" />
+  <meta property="og:image:alt" content="Прайс-лист студии детейлинга DetailPro" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            graphite: '#090C12',
+            asphalt: '#121824',
+            line: '#1E293B',
+            accent: '#06B6D4',
+            amber: '#F59E0B',
+            tg: '#229ED9',
+            wa: '#25D366'
+          },
+          fontFamily: { sans: ['Manrope', 'sans-serif'] }
+        }
+      }
+    };
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Manrope', sans-serif; background: #090C12; color: #fff; }
+    .card { background: #121824; border: 1px solid #1E293B; }
+    .card-hover { transition: transform .3s ease, border-color .3s ease, box-shadow .3s ease; }
+    .card-hover:hover { transform: translateY(-4px); border-color: #06B6D4; box-shadow: 0 20px 40px -20px rgba(6,182,212,.35); }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; border-radius: .75rem; font-weight: 700; transition: all .25s ease; cursor: pointer; text-align: center; }
+    .btn:focus-visible, a:focus-visible, button:focus-visible { outline: 2px solid #06B6D4; outline-offset: 3px; }
+    .btn-accent { background: #06B6D4; color: #090C12; }
+    .btn-accent:hover { background: #22D3EE; box-shadow: 0 10px 30px -8px rgba(6,182,212,.6); }
+    .btn-tg { background: #229ED9; color: #fff; }
+    .btn-tg:hover { background: #2AABEE; box-shadow: 0 10px 30px -8px rgba(34,158,217,.6); }
+    .btn-wa { background: #25D366; color: #06130A; }
+    .btn-wa:hover { background: #3EE07A; box-shadow: 0 10px 30px -8px rgba(37,211,102,.6); }
+    .btn-ghost { border: 1px solid #1E293B; background: transparent; color: #fff; }
+    .btn-ghost:hover { border-color: #06B6D4; color: #06B6D4; }
+    .nav-link { position: relative; transition: color .2s ease; }
+    .nav-link::after { content: ""; position: absolute; left: 0; right: 0; bottom: -6px; height: 2px; background: #06B6D4; transform: scaleX(0); transition: transform .25s ease; }
+    .nav-link:hover::after, .nav-link.is-active::after { transform: scaleX(1); }
+    .nav-link.is-active { color: #06B6D4; }
+    .mobile-link.is-active { color: #06B6D4; border-left: 3px solid #06B6D4; padding-left: .75rem; }
+    .grad-text { background: linear-gradient(90deg, #06B6D4, #67E8F9); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .hero-glow { background: radial-gradient(ellipse at 80% 20%, rgba(6,182,212,.22), transparent 55%), radial-gradient(ellipse at 10% 90%, rgba(245,158,11,.10), transparent 50%); }
+    .burger span { display: block; width: 22px; height: 2px; background: #fff; margin: 5px 0; transition: transform .25s ease, opacity .25s ease; }
+    .burger.is-open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .burger.is-open span:nth-child(2) { opacity: 0; }
+    .burger.is-open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+  </style>
+</head>
+<body class="pb-20 md:pb-0 antialiased">
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="sticky top-0 z-50 border-b border-line bg-graphite/85 backdrop-blur-md">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-4">
+      <a href="index.html" class="flex items-center gap-2 text-xl font-extrabold tracking-tight">
+        <span class="grid h-9 w-9 place-items-center rounded-lg bg-accent text-sm font-extrabold text-graphite">DP</span>
+        <span>Detail<span class="text-accent">Pro</span></span>
+      </a>
+      <nav class="hidden items-center gap-8 text-sm font-semibold text-slate-300 md:flex" aria-label="Основная навигация">
+        <a data-nav href="index.html" class="nav-link hover:text-white">Главная</a>
+        <a data-nav href="services.html" class="nav-link hover:text-white">Услуги и цены</a>
+        <a data-nav href="portfolio.html" class="nav-link hover:text-white">Портфолио</a>
+        <a data-nav href="contacts.html" class="nav-link hover:text-white">О студии и FAQ</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <a data-messenger="telegram" class="btn btn-tg hidden px-4 py-2 text-sm sm:inline-flex">Telegram</a>
+        <a data-tel href="tel:+79000000000" class="hidden text-sm font-bold text-white lg:inline" data-contact="displayPhone">+7 (900) 000-00-00</a>
+        <button id="burger" type="button" class="burger flex h-11 w-11 flex-col items-center justify-center rounded-lg border border-line md:hidden" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div id="mobile-menu" class="hidden border-t border-line bg-graphite px-4 pb-6 pt-2 md:hidden">
+      <nav class="flex flex-col gap-1 text-base font-semibold" aria-label="Мобильная навигация">
+        <a data-nav href="index.html" class="mobile-link rounded-lg px-2 py-3 hover:text-accent">Главная</a>
+        <a data-nav href="services.html" class="mobile-link rounded-lg px-2 py-3 hover:text-accent">Услуги и цены</a>
+        <a data-nav href="portfolio.html" class="mobile-link rounded-lg px-2 py-3 hover:text-accent">Портфолио</a>
+        <a data-nav href="contacts.html" class="mobile-link rounded-lg px-2 py-3 hover:text-accent">О студии и FAQ</a>
+      </nav>
+      <div class="mt-4 grid grid-cols-2 gap-3">
+        <a data-messenger="telegram" class="btn btn-tg py-3 text-sm">Telegram</a>
+        <a data-messenger="whatsapp" class="btn btn-wa py-3 text-sm">WhatsApp</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================== HERO СТРАНИЦЫ ===================== -->
+    <section class="hero-glow border-b border-line">
+      <div class="mx-auto max-w-7xl px-4 py-16 md:py-20">
+        <p class="text-sm font-bold uppercase tracking-widest text-accent">Прайс-лист</p>
+        <h1 class="mt-3 max-w-3xl text-4xl font-extrabold leading-tight tracking-tight sm:text-5xl">Услуги и цены <span class="grad-text">DetailPro</span></h1>
+        <p class="mt-5 max-w-2xl text-lg text-slate-300">Цены указаны «от» и зависят от состояния автомобиля. Точную стоимость назовём по фото за 10&nbsp;минут. Гарантия по договору до 3&nbsp;лет.</p>
+        <div class="mt-8 flex flex-wrap gap-3">
+          <a href="#exterior" class="btn btn-ghost px-5 py-3 text-sm">Экстерьер и защита</a>
+          <a href="#interior" class="btn btn-ghost px-5 py-3 text-sm">Интерьер и химчистка</a>
+          <a href="#packages" class="btn btn-ghost px-5 py-3 text-sm">Пакеты «Под ключ»</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ЭКСТЕРЬЕР И ЗАЩИТА ===================== -->
+    <section id="exterior" class="mx-auto max-w-7xl scroll-mt-24 px-4 py-20" aria-labelledby="ext-title">
+      <div class="mb-10 flex items-end justify-between gap-4">
+        <div>
+          <p class="text-sm font-bold uppercase tracking-widest text-accent">Категория 01</p>
+          <h2 id="ext-title" class="mt-2 text-3xl font-extrabold tracking-tight sm:text-4xl">Экстерьер и защита</h2>
+        </div>
+      </div>
+
+      <div class="grid gap-6 md:grid-cols-2 xl:grid-cols-4">
+        <!-- Полировка 1 этап -->
+        <article class="card card-hover flex flex-col rounded-2xl p-7">
+          <h3 class="text-xl font-bold">Полировка кузова (1 этап)</h3>
+          <ul class="mt-5 flex-1 space-y-2 text-sm text-slate-300">
+            <li>• Бесконтактная мойка и деконтаминация</li>
+            <li>• Очистка кузова от смол и битума</li>
+            <li>• Маскировка резины и пластика</li>
+            <li>• Одноэтапная машинная полировка</li>
+            <li>• Защитный слой воска или синтетики</li>
+          </ul>
+          <p class="mt-5 text-sm text-slate-400">Срок: 1–2 дня</p>
+          <p class="mt-1 text-2xl font-extrabold">от 9 500 ₽</p>
+          <div class="mt-5 grid gap-2">
+            <a data-messenger="telegram" data-service="Полировка кузова (1 этап)" data-price="от 9 500 ₽" class="btn btn-tg py-3 text-sm">Записаться в Telegram</a>
+            <a data-messenger="whatsapp" data-service="Полировка кузова (1 этап)" data-price="от 9 500 ₽" class="btn btn-wa py-3 text-sm">WhatsApp</a>
+          </div>
+        </article>
+
+        <!-- Полировка 2 этапа -->
+        <article class="card card-hover flex flex-col rounded-2xl p-7">
+          <h3 class="text-xl font-bold">Полировка кузова (2 этапа)</h3>
+          <ul class="mt-5 flex-1 space-y-2 text-sm text-slate-300">
+            <li>• Всё из однократной полировки</li>
+            <li>• Глубокое удаление царапин и голограмм</li>
+            <li>• Шлифовка и выравнивание ЛКП</li>
+            <li>• Финишная полировка под освещением</li>
+            <li>• Контроль толщины ЛКП толщиномером</li>
+          </ul>
+          <p class="mt-5 text-sm text-slate-400">Срок: 2–4 дня</p>
+          <p class="mt-1 text-2xl font-extrabold">от 18 000 ₽</p>
+          <div class="mt-5 grid gap-2">
+            <a data-messenger="telegram" data-service="Полировка кузова (2 этапа)" data-price="от 18 000 ₽" class="btn btn-tg py-3 text-sm">Записаться в Telegram</a>
+            <a data-messenger="whatsapp" data-service="Полировка кузова (2 этапа)" data-price="от 18 000 ₽" class="btn btn-wa py-3 text-sm">WhatsApp</a>
+          </div>
+        </article>
+
+        <!-- Керамика -->
+        <article class="card card-hover flex flex-col rounded-2xl p-7 ring-1 ring-accent/40">
+          <span class="mb-3 inline-flex w-fit rounded-full bg-accent/15 px-3 py-1 text-xs font-bold text-accent">Хит продаж</span>
+          <h3 class="text-xl font-bold">Керамическое покрытие</h3>
+          <ul class="mt-5 flex-1 space-y-2 text-sm text-slate-300">
+            <li>• Подготовка кузова и обезжиривание</li>
+            <li>• Нанесение керамики 9H в 2 слоя</li>
+            <li>• Защита от реагентов, UV и бензина</li>
+            <li>• Гидрофобный эффект и лёгкая мойка</li>
+            <li>• Гарантия по договору до 3 лет</li>
+          </ul>
+          <p class="mt-5 text-sm text-slate-400">Срок: 3–5 дней</p>
+          <p class="mt-1 text-2xl font-extrabold">от 24 000 ₽</p>
+          <div class="mt-5 grid gap-2">
+            <a data-messenger="telegram" data-service="Керамическое покрытие" data-price="от 24 000 ₽" class="btn btn-tg py-3 text-sm">Записаться в Telegram</a>
+            <a data-messenger="whatsapp" data-service="Керамическое покрытие" data-price="от 24 000 ₽" class="btn btn-wa py-3 text-sm">WhatsApp</a>
+          </div>
+        </article>
+
+        <!-- PPF зоны риска -->
+        <article class="card card-hover flex flex-col rounded-2xl p-7">
+          <h3 class="text-xl font-bold">PPF — зоны риска</h3>
+          <ul class="mt-5 flex-1 space-y-2 text-sm text-slate-300">
+            <li>• Капот, передний бампер</li>
+            <li>• Передние крылья и фары</li>
+            <li>• Зеркала и порог</li>
+            <li>• Нанесение с подогревом и дистилляцией</li>
+            <li>• Гарантия на плёнку и работы</li>
+          </ul>
+          <p class="mt-5 text-sm text-slate-400">Срок: 2–3 дня</p>
+          <p class="mt-1 text-2xl font-extrabold">от 28 000 ₽</p>
+          <div class="mt-5 grid gap-2">
+            <a data-messenger="telegram" data-service="Оклейка PPF — зоны риска" data-price="от 28 000 ₽" class="btn btn-tg py-3 text-sm">Записаться в Telegram</a>
+            <a data-messenger="whatsapp" data-service="Оклейка PPF — зоны риска" data-price="от 28 000 ₽" class="btn btn-wa py-3 text-sm">WhatsApp</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="card mt-6 flex flex-col items-start justify-between gap-4 rounded-2xl p-6 sm:flex-row sm:items-center">
+        <p class="text-slate-300"><strong class="text-white">PPF полный кузов</strong> — от 180 000 ₽. Точная смета по площади плёнки и модели авто, расчёт по фото.</p>
+        <a data-messenger="telegram" data-service="Оклейка PPF — полный кузов" data-price="от 180 000 ₽" class="btn btn-accent px-5 py-3 text-sm">Узнать стоимость →</a>
+      </div>
+    </section>
+
+    <!-- ===================== ИНТЕРЬЕР И ХИМЧИСТКА ===================== -->
+    <section id="interior" class="mx-auto max-w-7xl scroll-mt-24 border-t border-line px-4 py-20" aria-labelledby="int-title">
+      <div class="mb-10">
+        <p class="text-sm font-bold uppercase tracking-widest text-accent">Категория 02</p>
+        <h2 id="int-title" class="mt-2 text-3xl font-extrabold tracking-tight sm:text-4xl">Интерьер и химчистка</h2>
+      </div>
+
+      <div class="grid gap-6 md:grid-cols-2 xl:grid-cols-3">
+        <!-- Химчистка салона -->
+        <article class="card card-hover flex flex-col rounded-2xl p-7">
+          <h3 class="text-xl font-bold">Химчистка салона</h3>
+          <ul class="mt-5 flex-1 space-y-2 text-sm text-slate-300">
+            <li>• Пылесос и очистка труднодоступных мест</li>
+            <li>• Паровая чистка сидений и ковров</li>
+            <li>• Экстракционная чистка тканевой обивки</li>
+            <li>• Чистка пластика, панели и потолка</li>
+            <li>• Нейтрализация запахов</li>
+          </ul>
+          <p class="mt-5 text-sm text-slate-400">Срок: 1 день</p>
+          <p class="mt-1 text-2xl font-extrabold">от 12 000 ₽</p>
+          <div class="mt-5 grid gap-2">
+            <a data-messenger="telegram" data-service="Химчистка салона" data-price="от 12 000 ₽" class="btn btn-tg py-3 text-sm">Записаться в Telegram</a>
+            <a data-messenger="whatsapp" data-service="Химчистка салона" data-price="от 12 000 ₽" class="btn btn-wa py-3 text-sm">WhatsApp</a>
+          </div>
+        </article>
+
+        <!-- Кожа и алькантара -->
+        <article class="card card-hover flex flex-col rounded-2xl p-7">
+          <h3 class="text-xl font-bold">Уход за кожей и алькантарой</h3>
+          <ul class="mt-5 flex-1 space-y-2 text-sm text-slate-300">
+            <li>• Деликатная очистка кожи и алькантары</li>
+            <li>• Удаление загрязнений и масляных следов</li>
+            <li>• Восстановление цвета и мягкости</li>
+            <li>• Защитный состав с UV-фильтром</li>
+            <li>• Обработка руля и рычага КПП</li>
+          </ul>
+          <p class="mt-5 text-sm text-slate-400">Срок: 1 день</p>
+          <p class="mt-1 text-2xl font-extrabold">от 9 000 ₽</p>
+          <div class="mt-5 grid gap-2">
+            <a data-messenger="telegram" data-service="Уход за кожей и алькантарой" data-price="от 9 000 ₽" class="btn btn-tg py-3 text-sm">Записаться в Telegram</a>
+            <a data-messenger="whatsapp" data-service="Уход за кожей и алькантарой" data-price="от 9 000 ₽" class="btn btn-wa py-3 text-sm">WhatsApp</a>
+          </div>
+        </article>
+
+        <!-- Озонирование -->
+        <article class="card card-hover flex flex-col rounded-2xl p-7">
+          <h3 class="text-xl font-bold">Озонирование салона</h3>
+          <ul class="mt-5 flex-1 space-y-2 text-sm text-slate-300">
+            <li>• Обработка озоном всех поверхностей</li>
+            <li>• Устранение запахов табака и еды</li>
+            <li>• Уничтожение бактерий и плесени</li>
+            <li>• Очистка кондиционера и вентиляции</li>
+            <li>• Выдача акта и рекомендации</li>
+          </ul>
+          <p class="mt-5 text-sm text-slate-400">Срок: 3–4 часа</p>
+          <p class="mt-1 text-2xl font-extrabold">от 3 000 ₽</p>
+          <div class="mt-5 grid gap-2">
+            <a data-messenger="telegram" data-service="Озонирование салона" data-price="от 3 000 ₽" class="btn btn-tg py-3 text-sm">Записаться в Telegram</a>
+            <a data-messenger="whatsapp" data-service="Озонирование салона" data-price="от 3 000 ₽" class="btn btn-wa py-3 text-sm">WhatsApp</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================== ПАКЕТЫ ПОД КЛЮЧ ===================== -->
+    <section id="packages" class="scroll-mt-24 border-t border-line bg-asphalt/40 py-20" aria-labelledby="pkg-title">
+      <div class="mx-auto max-w-7xl px-4">
+        <div class="max-w-2xl">
+          <p class="text-sm font-bold uppercase tracking-widest text-amber">Категория 03</p>
+          <h2 id="pkg-title" class="mt-2 text-3xl font-extrabold tracking-tight sm:text-4xl">Комплексные пакеты «Под ключ»</h2>
+          <p class="mt-4 text-slate-300">Объединяем работы в один заказ и даём скидку до 20% по сравнению с раздельной оплатой.</p>
+        </div>
+
+        <div class="mt-12 grid gap-6 lg:grid-cols-3">
+          <!-- Пакет 1 -->
+          <article class="card card-hover flex flex-col rounded-2xl p-8">
+            <span class="w-fit rounded-full bg-white/5 px-3 py-1 text-xs font-bold text-slate-300">Экономия до 12%</span>
+            <h3 class="mt-4 text-2xl font-extrabold">Пакет «Защита+»</h3>
+            <ul class="mt-6 flex-1 space-y-2 text-sm text-slate-300">
+              <li>• Полировка кузова (1 этап)</li>
+              <li>• Керамическое покрытие кузова</li>
+              <li>• Химчистка салона</li>
+              <li>• Фотоотчёт каждого этапа</li>
+            </ul>
+            <p class="mt-6 text-sm text-slate-400">Срок: 4–6 дней</p>
+            <p class="mt-1 text-3xl font-extrabold">от 42 000 ₽</p>
+            <div class="mt-6 grid gap-2">
+              <a data-messenger="telegram" data-service="Пакет «Защита+»" data-price="от 42 000 ₽" class="btn btn-tg py-3 text-sm">Записаться в Telegram</a>
+              <a data-messenger="whatsapp" data-service="Пакет «Защита+»" data-price="от 42 000 ₽" class="btn btn-wa py-3 text-sm">WhatsApp</a>
+            </div>
+          </article>
+
+          <!-- Пакет 2 -->
+          <article class="card card-hover relative flex flex-col rounded-2xl p-8 ring-2 ring-amber/60">
+            <span class="absolute -top-3 left-8 rounded-full bg-amber px-3 py-1 text-xs font-extrabold text-graphite">Популярный</span>
+            <span class="w-fit rounded-full bg-white/5 px-3 py-1 text-xs font-bold text-slate-300">Экономия до 15%</span>
+            <h3 class="mt-4 text-2xl font-extrabold">Пакет «Премиум»</h3>
+            <ul class="mt-6 flex-1 space-y-2 text-sm text-slate-300">
+              <li>• Полировка кузова (2 этапа)</li>
+              <li>• Керамическое покрытие кузова</li>
+              <li>• PPF капот и передний бампер</li>
+              <li>• Химчистка салона и озонирование</li>
+            </ul>
+            <p class="mt-6 text-sm text-slate-400">Срок: 8–10 дней</p>
+            <p class="mt-1 text-3xl font-extrabold">от 85 000 ₽</p>
+            <div class="mt-6 grid gap-2">
+              <a data-messenger="telegram" data-service="Пакет «Премиум»" data-price="от 85 000 ₽" class="btn btn-tg py-3 text-sm">Записаться в Telegram</a>
+              <a data-messenger="whatsapp" data-service="Пакет «Премиум»" data-price="от 85 000 ₽" class="btn btn-wa py-3 text-sm">WhatsApp</a>
+            </div>
+          </article>
+
+          <!-- Пакет 3 -->
+          <article class="card card-hover flex flex-col rounded-2xl p-8">
+            <span class="w-fit rounded-full bg-white/5 px-3 py-1 text-xs font-bold text-slate-300">Экономия до 20%</span>
+            <h3 class="mt-4 text-2xl font-extrabold">Пакет «Максимум»</h3>
+            <ul class="mt-6 flex-1 space-y-2 text-sm text-slate-300">
+              <li>• PPF полный кузов</li>
+              <li>• Керамическое покрытие 9H</li>
+              <li>• Химчистка салона и уход за кожей</li>
+              <li>• Озонирование и защита стёкол</li>
+            </ul>
+            <p class="mt-6 text-sm text-slate-400">Срок: 12–15 дней</p>
+            <p class="mt-1 text-3xl font-extrabold">от 210 000 ₽</p>
+            <div class="mt-6 grid gap-2">
+              <a data-messenger="telegram" data-service="Пакет «Максимум»" data-price="от 210 000 ₽" class="btn btn-tg py-3 text-sm">Записаться в Telegram</a>
+              <a data-messenger="whatsapp" data-service="Пакет «Максимум»" data-price="от 210 000 ₽" class="btn btn-wa py-3 text-sm">WhatsApp</a>
+            </div>
+          </article>
+        </div>
+
+        <p class="mt-10 text-center text-sm text-slate-400">Цены «от» указаны для легкового автомобиля среднего класса. Для внедорожников, минивэнов и сильно загрязнённых авто стоимость рассчитывается по фото.</p>
+      </div>
+    </section>
+
+    <!-- ===================== CTA ===================== -->
+    <section class="mx-auto max-w-7xl px-4 py-20">
+      <div class="card flex flex-col items-start justify-between gap-6 rounded-3xl p-10 md:flex-row md:items-center">
+        <div>
+          <h2 class="text-2xl font-extrabold sm:text-3xl">Не знаете, какая услуга нужна?</h2>
+          <p class="mt-2 text-slate-300">Пришлите 2–3 фото авто в мессенджер — подскажем, что действительно нужно, и назовём точную цену за 10 минут.</p>
+        </div>
+        <div class="flex w-full flex-col gap-3 sm:flex-row md:w-auto">
+          <a data-messenger="telegram" class="btn btn-tg px-6 py-4 text-sm">Telegram</a>
+          <a data-messenger="whatsapp" class="btn btn-wa px-6 py-4 text-sm">WhatsApp</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="border-t border-line bg-asphalt/40">
+    <div class="mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:grid-cols-2 lg:grid-cols-4">
+      <div>
+        <a href="index.html" class="flex items-center gap-2 text-xl font-extrabold">
+          <span class="grid h-9 w-9 place-items-center rounded-lg bg-accent text-sm text-graphite">DP</span>
+          <span>Detail<span class="text-accent">Pro</span></span>
+        </a>
+        <p class="mt-4 text-sm text-slate-400">Детейлинг-студия в Казани. Восстановление, керамика, PPF и химчистка с гарантией по договору.</p>
+      </div>
+      <div>
+        <p class="font-bold">Навигация</p>
+        <ul class="mt-4 space-y-2 text-sm text-slate-400">
+          <li><a data-nav href="index.html" class="nav-link hover:text-white">Главная</a></li>
+          <li><a data-nav href="services.html" class="nav-link hover:text-white">Услуги и цены</a></li>
+          <li><a data-nav href="portfolio.html" class="nav-link hover:text-white">Портфолио</a></li>
+          <li><a data-nav href="contacts.html" class="nav-link hover:text-white">О студии и FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="font-bold">Контакты</p>
+        <ul class="mt-4 space-y-2 text-sm text-slate-400">
+          <li><a data-tel href="tel:+79000000000" class="hover:text-white" data-contact="displayPhone">+7 (900) 000-00-00</a></li>
+          <li data-contact="address">г. Казань, ул. Примерная, 1, бокс 3</li>
+          <li data-contact="workHours">Пн–Сб: 09:00–20:00, Вс: выходной</li>
+        </ul>
+      </div>
+      <div>
+        <p class="font-bold">Мы в мессенджерах</p>
+        <div class="mt-4 flex flex-col gap-3">
+          <a data-messenger="telegram" class="btn btn-tg py-3 text-sm">Написать в Telegram</a>
+          <a data-messenger="whatsapp" class="btn btn-wa py-3 text-sm">Написать в WhatsApp</a>
+        </div>
+      </div>
+    </div>
+    <div class="border-t border-line">
+      <div class="mx-auto flex max-w-7xl flex-col gap-2 px-4 py-6 text-xs text-slate-500 sm:flex-row sm:justify-between">
+        <p>© <span data-year>2026</span> DetailPro. Все права защищены.</p>
+        <p>Гарантия по договору на выполненные работы. Цены указаны «от» и уточняются по фото.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== STICKY BOTTOM BAR (мобильные < 768px) ===================== -->
+  <div class="fixed inset-x-0 bottom-0 z-40 border-t border-line bg-graphite/95 p-3 backdrop-blur-md md:hidden">
+    <div class="grid grid-cols-3 gap-2">
+      <a data-tel href="tel:+79000000000" class="btn btn-ghost flex-col gap-0.5 py-2.5 text-xs">
+        <span class="text-base">📞</span>Позвонить
+      </a>
+      <a data-messenger="telegram" class="btn btn-tg flex-col gap-0.5 py-2.5 text-xs">
+        <span class="text-base">✈</span>Telegram
+      </a>
+      <a data-messenger="whatsapp" class="btn btn-wa flex-col gap-0.5 py-2.5 text-xs">
+        <span class="text-base">💬</span>WhatsApp
+      </a>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"1954b47c125f43f8b4338b3c4f804e4f","spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>
